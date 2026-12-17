@@ -11,7 +11,7 @@
 <img width="1916" height="967" alt="image" src="https://github.com/user-attachments/assets/800189ed-729b-4f28-a3fe-df48cbd1d9ef" />
 
 
-live URL:hervoice-portal-git-main-lavanyamani060708-code.vercel.app
+live URL:https://hervoice-portal-aw4eitvw9-lavanyamani060708-code.vercel.app/
 
 
 # 🌸 HerVoice – Women Support and Awareness Portal
